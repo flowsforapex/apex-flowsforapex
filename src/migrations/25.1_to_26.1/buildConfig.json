@@ -103,6 +103,7 @@
       , { "content_type": "plaintext", "path": "views/", "name": "flow_rest_processes_vw.sql", "add_show_errors": false }
       , { "content_type": "plaintext", "path": "views/", "name": "flow_rest_step_event_log_vw.sql", "add_show_errors": false }
       , { "content_type": "plaintext", "path": "views/", "name": "flow_rest_subflows_vw.sql", "add_show_errors": false }
+      , { "content_type": "plaintext", "path": "views/", "name": "flow_startable_adhoc_activities_vw.sql", "add_show_errors": false }
       , { "content_type": "plaintext", "path": "views/", "name": "flow_startable_diagrams_vw.sql", "add_show_errors": false }
       , { "content_type": "plaintext", "path": "views/", "name": "flow_subflows_vw.sql", "add_show_errors": false }
       , { "content_type": "plaintext", "path": "views/", "name": "flow_task_inbox_vw.sql", "add_show_errors": false }
